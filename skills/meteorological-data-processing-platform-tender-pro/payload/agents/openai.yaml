@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "多源测绘数据云协同平台招投标商机"
+display_name_en: "Multi-source Surveying Cloud Collaboration Tenders"
+short_description: "多源测绘数据云协同平台商机查询与原文核验"
+description: "查询多源测绘数据云协同平台招投标线索，核验多源测绘数据、云协同平台及采购范围，区分单纯测绘服务和设备采购。"
+default_prompt: "使用 $multi-source-surveying-cloud-collaboration-tender 查询多源测绘数据云协同平台招投标商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天多源测绘数据云协同平台招投标商机，先展示第一页并说明待核验事项。"
+- "核验我提供的多源测绘数据云协同平台公告，整理项目范围、交付期限和资格要求。"
+- "分析多源测绘数据云协同平台招中标情况，说明样本覆盖、项目范围与金额口径。"
+examples_en:
+- "Find recent multi-source surveying data cloud collaboration platform tenders, starting with page one and noting unverified details."
+- "Review my multi-source surveying data cloud collaboration platform notice for project scope, delivery period and eligibility requirements."
+- "Analyze multi-source surveying data cloud collaboration platform tenders and awards, explaining sample coverage, project scope and amount definitions."
+interface:
+  display_name: "多源测绘数据云协同平台招投标商机"
+  short_description: "多源测绘数据云协同平台商机查询与原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $multi-source-surveying-cloud-collaboration-tender 查询多源测绘数据云协同平台招投标商机，说明证据和待核验事项。"
